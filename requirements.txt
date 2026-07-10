@@ -1,0 +1,11 @@
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+pyyaml>=6.0
+tenacity>=8.2
+tqdm>=4.66
+python-dateutil>=2.9
+pypdf>=4.2

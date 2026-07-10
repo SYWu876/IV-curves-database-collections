@@ -1,0 +1,53 @@
+queries:
+  - 'MoS2 transistor contact resistance I-V'
+  - 'MoS2 FET output characteristics contact resistance'
+  - 'WS2 transistor contact resistance I-V'
+  - 'WSe2 FET contact resistance output characteristics'
+  - 'MoSe2 transistor contact resistance'
+  - 'MoTe2 transistor contact resistance'
+  - 'graphene contact resistance transfer length method'
+  - 'black phosphorus transistor contact resistance'
+  - 'ReS2 transistor contact resistance'
+  - 'two-dimensional semiconductor metal contact TLM'
+  - 'van der Waals contact 2D transistor I-V'
+  - '2D material Schottky barrier temperature dependent I-V'
+  - 'h-BN tunnel junction current voltage'
+  - '2D heterojunction diode current voltage'
+
+materials:
+  - MoS2
+  - WS2
+  - WSe2
+  - MoSe2
+  - MoTe2
+  - graphene
+  - black phosphorus
+  - phosphorene
+  - ReS2
+  - ReSe2
+  - h-BN
+  - BP
+
+include_terms:
+  - contact resistance
+  - transfer length method
+  - TLM
+  - output characteristics
+  - drain current
+  - current-voltage
+  - current voltage
+  - I-V
+  - Id-Vd
+  - transistor
+  - FET
+  - Schottky
+
+exclude_terms:
+  - review
+  - perspective
+  - corrigendum
+  - erratum
+
+target_papers: 250
+from_year: 2004
+to_year: 2026

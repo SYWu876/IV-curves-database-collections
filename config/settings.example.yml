@@ -1,0 +1,9 @@
+contact_email: sywu@gms.ndhu.edu.tw
+openalex_api_key: ''
+crossref_mailto: sywu@gms.ndhu.edu.tw
+user_agent: 'NDHU-2D-IV-DB/0.1 (mailto:sywu@gms.ndhu.edu.tw)'
+request_delay_seconds: 1.0
+max_download_mb: 100
+output_dir: outputs
+allow_article_pdf_download: true
+allow_landing_page_supplement_scan: true
